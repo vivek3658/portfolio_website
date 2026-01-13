@@ -1,13 +1,13 @@
 import React from 'react'
 import './App.css'
-import Hero from './components/Hero'
-import Github from './components/Github'
-import Leetcode from './components/Leetcode'
-import Email from './components/Email'
-import Projects from './components/Projects'
-import Skills from './components/Skills'
-import About from './components/About'
-import Social from './components/Social'
+import Hero from './components/Hero.jsx'
+import Github from './components/Github.jsx'
+import Leetcode from './components/Leetcode.jsx'
+import Email from './components/Email.jsx'
+import Projects from './components/Projects.jsx'
+import Skills from './components/Skills.jsx'
+import About from './components/About.jsx'
+import Social from './components/Social.jsx'
 
 const App = () => {
   return (

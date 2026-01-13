@@ -1,6 +1,6 @@
 import React from 'react'
 import '../App.css'
-import ProjectCard from './ProjectCard'
+import ProjectCard from './ProjectCard.jsx'
  const projects = [
     {
       "count":1,
@@ -11,7 +11,7 @@ import ProjectCard from './ProjectCard'
     },
     { "count":2,
       "name":"Portfolio Project",
-      "link":"https://portfolio.netlify.app",
+      "link":"https://vivekmakwana.netlify.app",
       "image":"https://i.pinimg.com/736x/f3/6a/ab/f36aab315cf2c175997b22e4b8d05fae.jpg",
       "description":"Builded my own portfolio website using react"
     }

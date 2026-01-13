@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import '../App.css'
 import axios from 'axios';
-import GithubCard from './GithubCard';
+import GithubCard from './GithubCard.jsx';
 
 const Github = () => {
     const [data,setData] = useState([]);
