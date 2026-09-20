@@ -1,27 +1,68 @@
-import React from 'react'
-import '../App.css'
+import React from 'react';
+import { ExternalLink } from 'lucide-react';
+import { GithubIcon, LinkedinIcon, LeetcodeIcon, XTwitterIcon } from './Icons';
 
-const Social = () => {
+const Social = ({ onOpenResume }) => {
+  const socials = [
+    {
+      name: "GitHub",
+      handle: "@vivek3658",
+      sub: "28+ Public Repositories",
+      icon: <GithubIcon size={20} />,
+      url: "https://github.com/vivek3658",
+      colorClass: "social-github"
+    },
+    {
+      name: "LinkedIn",
+      handle: "vivekmakwana3",
+      sub: "Professional Network",
+      icon: <LinkedinIcon size={20} />,
+      url: "https://www.linkedin.com/in/vivekmakwana3/",
+      colorClass: "social-linkedin"
+    },
+    {
+      name: "LeetCode",
+      handle: "vivek3658",
+      sub: "95+ Solved (Java)",
+      icon: <LeetcodeIcon size={20} />,
+      url: "https://leetcode.com/u/vivek3658/",
+      colorClass: "social-leetcode"
+    },
+    {
+      name: "X (Twitter)",
+      handle: "@VivekMakwana369",
+      sub: "Tech Thoughts & Updates",
+      icon: <XTwitterIcon size={20} />,
+      url: "https://x.com/VivekMakwana369",
+      colorClass: "social-x"
+    }
+  ];
+
   return (
-    <div className='social-section'>
-        <div className='social-header'>
-          <img src="https://i.pinimg.com/736x/49/32/80/49328097f84b5b6d80ffe0c104e4f429.jpg" alt="" className='social-logo'/>
-          <h3>Social & Others</h3>
-        </div>
-        <div className='social-main'>
-          <h4>Social</h4>
-          <div className='social'>
-            <a href="https://github.com/vivek3658/" target='_blank' className='social-button github'>Github</a>
-            <a href="https://www.linkedin.com/in/vivekmakwana3/" target='_blank' className='social-button linkedin'>Linkedin</a>
-            <a href="https://x.com/VivekMakwana369" target='_blank' className='social-button x'>X</a>
-          </div>
-            <h4>Others</h4>
-          <div className='others'>
-           <a href="" className='other-button resume'>Resume</a>
-          </div>
-        </div>
+    <div className="social-cards-wrapper">
+      <div className="social-cards-grid">
+        {socials.map((item, idx) => (
+          <a
+            key={idx}
+            href={item.url}
+            target="_blank"
+            rel="noreferrer"
+            className={`social-platform-card ${item.colorClass}`}
+          >
+            <div className="platform-icon-wrap">{item.icon}</div>
+            <div className="platform-details">
+              <div className="platform-name-row">
+                <span className="platform-name">{item.name}</span>
+                <ExternalLink size={13} className="platform-arrow" />
+              </div>
+              <span className="platform-handle">{item.handle}</span>
+              <span className="platform-sub">{item.sub}</span>
+            </div>
+          </a>
+        ))}
+      </div>
     </div>
-  )
-}
+  );
+};
 
-export default Social
+export default Social;
