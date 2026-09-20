@@ -1,3 +1,4 @@
+import React from 'react';
 import { ExternalLink, Layers, ArrowUpRight, CheckCircle2 } from 'lucide-react';
 import { GithubIcon } from './Icons';
 

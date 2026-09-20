@@ -1,3 +1,4 @@
+import React from 'react';
 import { Terminal, Mail, ArrowUp, Heart, Sparkles } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './Icons';
 
